@@ -1,0 +1,38 @@
+:root {
+  --bg: #f2f6fb;
+  --panel-bg: #ffffff;
+  --panel-border: #d7e6f2;
+  --text: #132433;
+  --text-soft: #5f7282;
+  font-family: 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  line-height: 1.4;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: var(--text);
+  background:
+    radial-gradient(circle at 16% 8%, #e9f7ff 0%, transparent 45%),
+    radial-gradient(circle at 92% 3%, #fff4da 0%, transparent 42%),
+    var(--bg);
+}
+
+#root {
+  min-height: 100svh;
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
